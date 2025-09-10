@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Course Bootcamp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Navbar -->
+  <header>
+    <nav id="navbar" class="nav" aria-label="Primary">
+      <a class="logo" href="#home">CodeCamp</a>
+
+      <!-- Mobile toggle -->
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        ☰
+      </button>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#courses">Courses</a></li>
+        <li><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li><a class="nav-link" href="#contact">Enroll</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sections -->
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <h1>Launch Your Tech Career</h1>
+      <p>Join our online coding bootcamp and become job-ready in just a few months.</p>
+      <a href="#courses" class="cta">View Courses</a>
+      <a href="#contact" class="cta secondary">Enroll Now</a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>Why Choose CodeCamp?</h2>
+      <p>We offer hands-on, mentor-led training programs designed to give you the skills top employers demand. Whether you're a beginner or leveling up your career, we’ve got you covered.</p>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section">
+      <h2>Our Courses</h2>
+      <ul>
+        <li><strong>Full-Stack Web Development</strong> – Learn HTML, CSS, JavaScript, React, Node.js</li>
+        <li><strong>Data Science & AI</strong> – Python, Machine Learning, and Data Visualization</li>
+        <li><strong>Cybersecurity Bootcamp</strong> – Network security, ethical hacking, and defense strategies</li>
+      </ul>
+      <a href="#contact" class="cta">Enroll Today</a>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+      <h2>What Our Students Say</h2>
+      <blockquote>
+        "CodeCamp changed my life. Within 6 months, I landed my dream job as a software engineer!" – Alex M.
+      </blockquote>
+      <blockquote>
+        "The mentorship and career support were game-changers. Highly recommend!" – Priya S.
+      </blockquote>
+    </section>
+
+    <!-- Contact / Enroll -->
+    <section id="contact" class="section">
+      <h2>Ready to Start?</h2>
+      <p>Sign up today and take the first step towards your new career.</p>
+      <form class="enroll-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <button type="submit" class="cta">Join Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 CodeCamp | Learn. Build. Grow.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
